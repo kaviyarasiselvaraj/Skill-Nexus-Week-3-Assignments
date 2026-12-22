@@ -1,0 +1,259 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 45px 20px;
+}
+
+.upload-card {
+  width: 100%;
+  max-width: 750px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+h1 {
+  color: #243b67;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Image Selection Area */
+.upload-area {
+  background: #f7f9ff;
+  border: 2px dashed #8ca9e8;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.upload-area h3 {
+  color: #243b67;
+  margin-bottom: 15px;
+}
+
+input[type="file"] {
+  display: block;
+  margin: 15px auto;
+  max-width: 100%;
+  color: #555;
+  cursor: pointer;
+}
+
+.file-info {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+
+.selected-file {
+  color: #243b67;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Custom Image Name */
+.name-input {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.name-input label {
+  display: block;
+  color: #243b67;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.name-input input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.name-input input:focus {
+  border-color: #3158a5;
+  box-shadow: 0 0 5px rgba(49, 88, 165, 0.2);
+}
+
+/* Image Preview */
+.preview {
+  margin-top: 25px;
+}
+
+.preview h3 {
+  color: #243b67;
+  margin-bottom: 12px;
+}
+
+.preview img {
+  max-width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-button {
+  width: 100%;
+  background: #3158a5;
+  color: white;
+  padding: 13px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.upload-button:hover {
+  background: #243b67;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Status Message */
+.message {
+  margin-top: 18px;
+  color: #245c35;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+/* Gallery */
+.gallery {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #eee;
+  width: 100%;
+}
+
+.gallery h2 {
+  color: #243b67;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.image-count {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  color: #888;
+  padding: 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+.gallery-item {
+  min-width: 0;
+  overflow: hidden;
+  background: #f7f9ff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.gallery-image-name {
+  color: #243b67;
+  font-size: 14px;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+.gallery-filename {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #777;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+/* Delete Button */
+.delete-button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  background: #dc3545;
+  color: white;
+  font-size: 13px;
+}
+
+.delete-button:hover {
+  background: #b02a37;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .app {
+    padding: 20px 10px;
+  }
+
+  .upload-card {
+    padding: 22px 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-item img {
+    height: 120px;
+  }
+}

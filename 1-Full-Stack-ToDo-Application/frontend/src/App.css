@@ -1,0 +1,278 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f3f5fa;
+  color: #202b45;
+  min-height: 100vh;
+}
+
+/* AUTHENTICATION PAGES */
+
+.auth-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #172554, #2563eb);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.auth-card h1 {
+  margin-bottom: 12px;
+  color: #172554;
+  font-size: 28px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.auth-card > p {
+  margin: 0 0 25px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.auth-card form button {
+  width: 100%;
+}
+
+.auth-card form + p {
+  margin-top: 22px;
+  margin-bottom: 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.auth-card a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+/* MESSAGES */
+
+.error-message {
+  color: #dc2626 !important;
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px !important;
+  line-height: 1.5;
+}
+
+.success-message {
+  color: #15803d !important;
+  background: #dcfce7;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px !important;
+  line-height: 1.5;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dashboard-header {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  font-size: 26px;
+}
+
+.dashboard-header button {
+  background: #ef4444;
+}
+
+.dashboard-header button:hover {
+  background: #dc2626;
+}
+
+.dashboard-content {
+  width: 90%;
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.dashboard-content h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.dashboard-content > p {
+  color: #64748b;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* ADD TASK FORM */
+
+.task-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.task-form input:focus {
+  border-color: #2563eb;
+}
+
+.task-form button {
+  white-space: nowrap;
+}
+
+/* TASK LIST */
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.task-item span {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.task-item .completed {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task-item div {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-item div button:last-child {
+  background: #ef4444;
+}
+
+.task-item div button:last-child:hover {
+  background: #dc2626;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 25px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-header {
+    padding: 18px 5%;
+  }
+
+  .dashboard-content {
+    width: 95%;
+    margin: 25px auto;
+    padding: 12px;
+  }
+
+  .dashboard-content h2 {
+    font-size: 25px;
+  }
+}
